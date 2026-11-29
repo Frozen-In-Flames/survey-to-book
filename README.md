@@ -772,6 +772,12 @@ material.
   per genre and per book, as measured, with its root cause, the
   correction applied, and the control that now prevents or bounds
   it.
+- `corpus.json` — the corpus manifest: every published edition's
+  status (current, superseded, or excluded) in machine-readable
+  form. The training corpus for any model built on this series is
+  exactly its training-eligible entries. See `CORPUS.md`;
+  `tests/test_corpus_manifest.py` fails if a published book or
+  edition lacks an entry.
 - `demo/` — the demonstration answer sets, and the canonical
   character record (`frozen-in-flames-character.json`) they are
   drawn from.
